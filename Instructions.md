@@ -1,5 +1,5 @@
 Commands:</p>
-Arguments needed: nonce nonceCount realm cnonce qop algorithm password username entitybody (optional Digest URI)</p>
+<p>Arguments needed: nonce nonceCount realm cnonce qop algorithm password username entitybody (optional Digest URI)
 digest URI only needs to be used if it is different than the digest realm.</p>
 </p>
 Example: filename    nonce    ncount         digest realm   cnonce   qop  algorithm  password  username  entity body  digest URI (optional)</p>
