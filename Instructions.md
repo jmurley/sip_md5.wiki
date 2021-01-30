@@ -1,4 +1,4 @@
-Commands:</br>
+Commands:</p>
 Arguments needed: nonce nonceCount realm cnonce qop algorithm password username entitybody (optional Digest URI)</br>
 digest URI only needs to be used if it is different than the digest realm.</br>
 </br>
