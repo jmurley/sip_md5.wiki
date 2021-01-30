@@ -9,7 +9,7 @@ command: sip_md5.py 34000dfg 00000001 sip:sip.example.com  ytedf745h auth    MD5
 Valid choices for MD5 should be MD5 or MD5-sess
 If there is no entity body just put none.  If entity body includes spaces surround the entity body with double quotes.</p>
 
-<p>windows usage, no digest uri given:
+<p>windows usage, no digest uri given:<br>
 python sip_md5.py 0eeac66d97ab 00000001 hpbx15060udp.appiaservices.com oQ76wBG/U5fHEbk auth MD5 123456 9497670123 none
 
 <p>Windows usage, digest uri given:
