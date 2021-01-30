@@ -12,12 +12,12 @@ If there is no entity body just put none.  If entity body includes spaces surrou
 <p>windows usage, no digest uri given:
 python sip_md5.py 0eeac66d97ab 00000001 hpbx15060udp.appiaservices.com oQ76wBG/U5fHEbk auth MD5 123456 9497670123 none
 
-Windows usage, digest uri given:</p>
+<p>Windows usage, digest uri given:
 python sip_md5.py 0eeac66d97ab 00000001 hpbx15060udp.appiaservices.com oQ76wBG/U5fHEbk auth MD5 123456 9497670123 none example.com</p>
-</p>
-Linux usage, no digest uri given:</p>
+
+<p>Linux usage, no digest uri given:
 ./sip_md5.py 0eeac66d97ab 00000001 hpbx15060udp.appiaservices.com oQ76wBG/U5fHEbk auth MD5 123456 9497670123 none</p>
-</p>
-Linux usage, digest uri given:</p>
+
+<p>Linux usage, digest uri given:</p>
 python sip_md5.py 0eeac66d97ab 00000001 hpbx15060udp.appiaservices.com oQ76wBG/U5fHEbk auth MD5 123456 9497670123 none example.com</p>
 
